@@ -1,0 +1,11 @@
+# Initial dependency list; versions pending reproducibility testing.
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+xgboost
+mord
+matplotlib
+seaborn
+jupyter
